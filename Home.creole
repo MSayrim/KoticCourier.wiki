@@ -7,11 +7,11 @@
   
 
    #Uygulama Durum ve Renkler
-    Sarı --> Onay bekliyor
-    Mavi --> Hazırlanıyor
-    Yeşil --> Teslim Edildi
-    Mor --> Tamamlandı
-    Kırmızı --> iptal/red
+*     Sarı --> Onay bekliyor
+*     Mavi --> Hazırlanıyor
+*     Yeşil --> Teslim Edildi
+*     Mor --> Tamamlandı
+*     Kırmızı --> iptal/red
 
 ![Uygulama Tasarım](https://i.ibb.co/wCjczpg/Uygulama-Tasar-m.png)
 
