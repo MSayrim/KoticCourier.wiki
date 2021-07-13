@@ -15,6 +15,5 @@
 
 ![Uygulama Tasarım](https://i.ibb.co/wCjczpg/Uygulama-Tasar-m.png)
 
-
-![gif](https://s6.gifyu.com/images/KoticCourier.gif)
+[Kullanım Gif](https://s6.gifyu.com/images/KoticCourier.gif)
 
