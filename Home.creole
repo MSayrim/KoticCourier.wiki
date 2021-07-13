@@ -34,3 +34,9 @@ Eğer önce kuryeye girerseniz çıkışta offline olacağı için kullanıcı l
 
 #Db inspecter
 {{https://i.ibb.co/rwqtdz2/dbspec.jpg|databaseInspecter}}
+
+
+#Proje ile ilgili
+[[https://docs.google.com/spreadsheets/d/1b2JSl2_Um6aivbkG589k761UtVTYlRbXctrqh7iJmSs/edit?usp=sharing|DB Tasarım]]
+
+[[https://drive.google.com/file/d/1ouan3HkeuZ2hnQYxqPru-TUFNPtZvJIv/view?usp=sharing|KoticCourierAPK]]
