@@ -21,9 +21,10 @@ Kullanıcılar ortak olarak arayüzlerin de alt ortada konumlanan çıkış yapm
 *     Mor --> Tamamlandı
 *     Kırmızı --> iptal/red
 
-![Uygulama Tasarım](https://i.ibb.co/wCjczpg/Uygulama-Tasar-m.png)
+[[https://i.ibb.co/wCjczpg/Uygulama-Tasar-m.png|Uygulama Tasarım]]
 
-[Kullanım Gif](https://s6.gifyu.com/images/KoticCourier.gif)
+
+"Kullanım Gif":https://s6.gifyu.com/images/KoticCourier.gif
 
 
 #Test aşaması için dipnot 
@@ -37,6 +38,5 @@ Eğer önce kuryeye girerseniz çıkışta offline olacağı için kullanıcı l
 
 
 #Proje ile ilgili
-[[https://docs.google.com/spreadsheets/d/1b2JSl2_Um6aivbkG589k761UtVTYlRbXctrqh7iJmSs/edit?usp=sharing|DB Tasarım]]
-
-[[https://drive.google.com/file/d/1ouan3HkeuZ2hnQYxqPru-TUFNPtZvJIv/view?usp=sharing|KoticCourierAPK]]
+"DBTasarım":https://docs.google.com/spreadsheets/d/1b2JSl2_Um6aivbkG589k761UtVTYlRbXctrqh7iJmSs/edit?usp=sharing 
+"KoticCourierAPK":https://drive.google.com/file/d/1ouan3HkeuZ2hnQYxqPru-TUFNPtZvJIv/view?usp=sharing
