@@ -1,5 +1,5 @@
 
-Kurye uygulamasında 2 adet kullanıcı tipi bulunmakta "Kullanıcı" ve "Kurye" bir telefon numarası ile bir tipte giriş yapılabilir. Giriş ekranından Telefon numarası ile kullanıcı tipine göre kurye yada kullanıcı olarak giriş yapılır. Kullanıcı girişi yapıldığında önümüze sipariş ekranı gelir burada onaylanmayan siparişler iptal edilebilir, sağ alt köşede ise çevrimiçi olan kuryeler listesine gidilir. Burada kurye üzerine basıldığında popup ekran olarak sipariş alınır.
+Kurye uygulamasında 2 adet kullanıcı tipi bulunmakta "Kullanıcı" ve "Kurye" bir telefon numarası ile bir tipte giriş yapılabilir. Kayıtlı olmayan bir telefon ile giriş yapıldığında basılan butona bağlı türde (kullanıcı veya kurye) hesap oluşturulur ve giriş yapılır. Giriş ekranından Telefon numarası ile kullanıcı tipine göre kurye yada kullanıcı olarak giriş yapılır. Kullanıcı girişi yapıldığında önümüze sipariş ekranı gelir burada onaylanmayan siparişler iptal edilebilir, sağ alt köşede ise çevrimiçi olan kuryeler listesine gidilir. Burada kurye üzerine basıldığında Popup ekran olarak sipariş alınır.
 
 
 ----
