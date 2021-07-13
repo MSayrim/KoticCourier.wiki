@@ -34,7 +34,7 @@ Kullanıcı Tel: 5554443322
 Eğer önce kuryeye girerseniz çıkışta offline olacağı için kullanıcı listesinde gözükmez. Eğer testleri android studio üzerinden yapacarsanız database inspecter üzerinden verileri düzenleyebilirsiniz tabi telefon nosunun 10 haneli olduğunu unutmayın :)
 
 #Db inspecter
-{{https://i.ibb.co/rwqtdz2/dbspec.jpg|databaseInspecter}}
+!https://i.ibb.co/rwqtdz2/dbspec.jpg|databaseInspecter(databaseInspecter)!
 
 
 #Proje ile ilgili
